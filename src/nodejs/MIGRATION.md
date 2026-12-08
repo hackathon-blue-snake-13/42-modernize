@@ -6,6 +6,7 @@ This is a modernized version of the legacy COBOL accounting system, now implemen
 ## Migration Summary
 
 ### What Changed
+
 - **Language**: COBOL → JavaScript (Node.js)
 - **Architecture**: Modular class-based design instead of procedural with CALL statements
 - **Data Management**: In-memory storage with structured balance management
@@ -27,6 +28,7 @@ This is a modernized version of the legacy COBOL accounting system, now implemen
 5. **Testing**: JavaScript has robust testing frameworks available
 
 ### Features
+
 - View current account balance
 - Credit accounts (add funds)
 - Debit accounts (withdraw funds) with insufficient funds protection
@@ -48,12 +50,13 @@ npm start
 ### File Mapping (COBOL → Node.js)
 
 | COBOL File | Node.js Equivalent | Functionality |
-|-----------|-------------------|--------------|
+| --- | --- | --- |
 | `main.cob` | `accountManager.js` (displayMenu, run) | Main menu and program loop |
 | `data.cob` | `accountManager.js` (balance property) | Account balance storage |
 | `operations.cob` | `accountManager.js` (methods) | Credit/Debit operations |
 
 ### Future Enhancements
+
 - [ ] Add database persistence
 - [ ] Create REST API for integration with other systems
 - [ ] Add transaction history/audit logging
